@@ -248,7 +248,7 @@ For this course, students will develop their autonomous racing algorithms using 
 
 > [!TIP]
 > - The tech stack for this course has been released publicly on [GitHub](https://github.com/AutoDRIVE-Ecosystem/Clemson-University-AuE-X930-Tech-Stack).
-> - The lab resources for this course have been released publicly on [GitHub](https://github.com/Tinker-Twins/AuE-X930-Autonomous-Racing).
+> - The lab resources for this course have been released publicly on [GitHub](https://github.com/Tinker-Twins/AuE-X930-Autonomous-Racing-Labs).
 
 ## Citation
 
